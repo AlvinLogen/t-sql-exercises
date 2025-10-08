@@ -4,7 +4,7 @@ GO
 IF NOT EXISTS (SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_NAME = 'OrderItems')
 BEGIN
     CREATE TABLE OrderItems (
-        OrderItemID int IDENTITY(1,1) PRIMARY KEY
+        OrderItemID int IDENTITY(1,1) PRIMARY KEY,
         OrderID int NOT NULL,
         ProductName nvarchar(100) NOT NULL,
         Quantity int NOT NULL,
